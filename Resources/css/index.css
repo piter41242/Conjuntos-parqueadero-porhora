@@ -1,0 +1,27 @@
+body{
+	padding: 0;
+	margin: 0;
+	background: rgb(2,0,36);
+	background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 44%, rgba(0,212,255,1) 100%);
+	/*background-image: radial-gradient(circle at 27.79% 23.53%, #00ffff 0, #00c7ff 25%, #248fc9 50%, #275c81 75%, #1c3043 100%);*/
+	
+	
+}
+.card{
+	margin-top: 10%;
+	border-radius: 1rem;
+}
+.img-fluid{
+	border-radius: 1rem 0 0 1rem;
+}
+form div i{
+	color: #000;
+	
+}
+form h5{
+	letter-spacing: 1px;
+}
+#log{
+	border-radius:10px;
+	background-image: radial-gradient(circle at 76.15% 106.08%, #feffff 0, #ebffff 12.5%, #d6ffff 25%, #bef9fd 37.5%, #a4eef8 50%, #89e3f4 62.5%, #6ed8f3 75%, #54cdf2 87.5%, #39c3f2 100%);
+}
